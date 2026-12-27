@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min Education | 20 Years of Excellence in Learning</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#2563EB',
+                            indigo: '#4F46E5',
+                            purple: '#7C3AED',
+                            lavender: '#F3E8FF',
+                            sky: '#EFF6FF',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth view transitions */
+        .page-view {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Subtle animated background blob */
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(79, 70, 229, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-indigo-100/80 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Brand Logo -->
+                <button onclick="switchView('home')" class="flex items-center gap-2.5 group focus:outline-none">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-600 flex items-center justify-center shadow-md shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222" />
+                        </svg>
+                    </div>
+                    <div class="text-left">
+                        <span class="block text-xl font-extrabold tracking-tight bg-gradient-to-r from-blue-700 via-indigo-600 to-purple-600 bg-clip-text text-transparent leading-tight">
+                            Min Education
+                        </span>
+                        <span class="hidden sm:block text-[10px] font-semibold uppercase tracking-widest text-indigo-500">
+                            Inspiring Minds
+                        </span>
+                    </div>
+                </button>
+
+                <!-- Desktop & Mobile Nav Links -->
+                <nav class="flex items-center gap-2 sm:gap-4" aria-label="Primary Navigation">
+                    <button id="nav-home" onclick="switchView('home')" class="px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200 bg-indigo-50 text-indigo-700">
+                        Home
+                    </button>
+                    <button id="nav-contact" onclick="switchView('contact')" class="px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200 text-slate-600 hover:text-indigo-700 hover:bg-slate-50">
+                        Contact
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="flex-grow">
+
+        <!-- ================= HOME VIEW ================= -->
+        <section id="view-home" class="page-view block">
+            
+            <!-- Hero Section -->
+            <div class="relative overflow-hidden bg-gradient-to-b from-blue-50/80 via-indigo-50/40 to-white pt-16 pb-20 sm:pt-24 sm:pb-28 border-b border-indigo-50">
+                <!-- Decorative soft blobs -->
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-6xl h-full pointer-events-none overflow-hidden">
+                    <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-blue-400/15 blur-3xl"></div>
+                    <div class="absolute top-12 -right-24 w-80 h-80 rounded-full bg-purple-400/20 blur-3xl"></div>
+                </div>
+                <div class="absolute inset-0 bg-grid-pattern opacity-60 pointer-events-none"></div>
+
+                <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <!-- Experience Badge -->
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-indigo-100 shadow-sm mb-8">
+                        <span class="flex h-2.5 w-2.5 rounded-full bg-gradient-to-r from-blue-500 to-purple-500"></span>
+                        <span class="text-sm font-semibold text-indigo-700">20 Years of Experience in Education</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.15] mb-6">
+                        Empowering Young Minds for a 
+                        <span class="bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 bg-clip-text text-transparent">
+                            Brighter Future
+                        </span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed mb-10">
+                        At Min Education, we believe every student has unique potential. For two decades, we have been dedicated to personalized, high-quality learning that builds strong academic foundations, confidence, and future-ready skills.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <button onclick="switchView('contact')" class="w-full sm:w-auto px-8 py-4 rounded-2xl text-white font-semibold bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 hover:from-blue-700 hover:via-indigo-700 hover:to-purple-700 shadow-lg shadow-indigo-500/25 hover:shadow-indigo-500/40 transform hover:-translate-y-0.5 transition-all duration-200">
+                            Contact Us
+                        </button>
+                        <a href="#classes" class="w-full sm:w-auto px-8 py-4 rounded-2xl text-indigo-700 font-semibold bg-white border border-indigo-200 hover:bg-indigo-50 hover:border-indigo-300 shadow-sm transition-all duration-200">
+                            Explore Our Classes
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Our Specialized Classes Section -->
+            <div id="classes" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-sm font-bold uppercase tracking-wider text-purple-600 mb-2 block">Specialized Curriculum</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">
+                        Our Specialized Classes
+                    </h2>
+                    <p class="text-slate-600 text-lg">
+                        Engaging, structured programs designed to inspire curiosity and mastery in core literacy and modern STEM disciplines.
+                    </p>
+                </div>
+
+                <!-- 4 Class Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                    
+                    <!-- English Card -->
+                    <div class="group bg-white rounded-3xl p-7 border border-blue-100 shadow-sm hover:shadow-xl hover:shadow-blue-500/10 hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">English</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed flex-grow">
+                            Develop strong reading comprehension, persuasive writing, rich vocabulary, and confident communication skills for academic success.
+                        </p>
+                        <button onclick="openContactWithSubject('English')" class="mt-6 inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 group/btn">
+                            Inquire about English
+                            <svg class="w-4 h-4 ml-1.5 group-hover/btn:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Mathematics Card -->
+                    <div class="group bg-white rounded-3xl p-7 border border-indigo-100 shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center mb-6 group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-300">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Mathematics</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed flex-grow">
+                            Master foundational arithmetic, algebra, geometry, and advanced problem-solving strategies through clear, step-by-step guidance.
+                        </p>
+                        <button onclick="openContactWithSubject('Mathematics')" class="mt-6 inline-flex items-center text-sm font-semibold text-indigo-600 hover:text-indigo-700 group/btn">
+                            Inquire about Math
+                            <svg class="w-4 h-4 ml-1.5 group-hover/btn:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Robotics Card -->
+                    <div class="group bg-white rounded-3xl p-7 border border-purple-100 shadow-sm hover:shadow-xl hover:shadow-purple-500/10 hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center mb-6 group-hover:bg-purple-600 group-hover:text-white transition-colors duration-300">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Robotics</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed flex-grow">
+                            Hands-on engineering and creative design where students build, wire, and program real robots while learning teamwork and logic.
+                        </p>
+                        <button onclick="openContactWithSubject('Robotics')" class="mt-6 inline-flex items-center text-sm font-semibold text-purple-600 hover:text-purple-700 group/btn">
+                            Inquire about Robotics
+                            <svg class="w-4 h-4 ml-1.5 group-hover/btn:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Computer Science Card -->
+                    <div class="group bg-white rounded-3xl p-7 border border-violet-100 shadow-sm hover:shadow-xl hover:shadow-violet-500/10 hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-100 to-purple-100 text-violet-700 flex items-center justify-center mb-6 group-hover:from-blue-600 group-hover:to-purple-600 group-hover:text-white transition-all duration-300">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Computer Science</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed flex-grow">
+                            Explore coding fundamentals, algorithms, and computational thinking to turn imaginative ideas into real software projects.
+                        </p>
+                        <button onclick="openContactWithSubject('Computer Science')" class="mt-6 inline-flex items-center text-sm font-semibold text-violet-600 hover:text-violet-700 group/btn">
+                            Inquire about CS
+                            <svg class="w-4 h-4 ml-1.5 group-hover/btn:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Why Choose Min Education Highlight Strip -->
+            <div class="bg-gradient-to-r from-blue-700 via-indigo-700 to-purple-700 text-white py-16 sm:py-20">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-12">
+                        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Why Choose Min Education?</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+                        <!-- Highlight 1 -->
+                        <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-7 border border-white/15 text-center sm:text-left">
+                            <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center mb-5 mx-auto sm:mx-0">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">20 Years of Experience</h3>
+                            <p class="text-indigo-100 text-sm leading-relaxed">
+                                Two decades of proven teaching methods dedicated to helping students achieve measurable academic growth and confidence.
+                            </p>
+                        </div>
+
+                        <!-- Highlight 2 -->
+                        <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-7 border border-white/15 text-center sm:text-left">
+                            <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center mb-5 mx-auto sm:mx-0">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Individualized Guidance</h3>
+                            <p class="text-indigo-100 text-sm leading-relaxed">
+                                Small-group and personalized instruction tailored to each student's unique pace, learning style, and goals.
+                            </p>
+                        </div>
+
+                        <!-- Highlight 3 -->
+                        <div class="bg-white/10 backdrop-blur-sm rounded-3xl p-7 border border-white/15 text-center sm:text-left">
+                            <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center mb-5 mx-auto sm:mx-0">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Future-Ready Skills</h3>
+                            <p class="text-indigo-100 text-sm leading-relaxed">
+                                A balanced focus on essential literacy and hands-on STEM skills to prepare learners for tomorrow's opportunities.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT VIEW ================= -->
+        <section id="view-contact" class="page-view hidden bg-gradient-to-b from-blue-50/60 via-purple-50/30 to-white py-16 sm:py-24">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Header -->
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-sm font-bold uppercase tracking-wider text-indigo-600 mb-2 block">Get In Touch</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">
+                        Contact Min Education
+                    </h1>
+                    <p class="text-slate-600 text-lg">
+                        Have questions about our classes, schedules, or how we can support your child's learning journey? We warmly welcome parents and students to reach out!
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
+                    
+                    <!-- Direct Email & Friendly Info Card -->
+                    <div class="max-w-xl mx-auto bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-700 text-white rounded-3xl p-8 sm:p-10 shadow-xl shadow-indigo-500/20 text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-white/15 backdrop-blur-md border border-white/20 flex items-center justify-center mx-auto mb-5">
+                            <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-bold mb-3">We'd Love to Hear From You</h2>
+                        <p class="text-indigo-100 text-sm sm:text-base leading-relaxed mb-8">
+                            Whether you are looking to strengthen core English and Math skills or dive into Robotics and Computer Science, send us an email and we will respond promptly.
+                        </p>
+
+                        <!-- Email Box with Send & Copy Actions -->
+                        <div class="bg-white/15 backdrop-blur-md rounded-2xl p-6 border border-white/20 mb-8">
+                            <span class="block text-xs font-semibold uppercase tracking-wider text-indigo-200 mb-2">Direct Email</span>
+                            <a href="mailto:info@mineducation.com" class="text-xl sm:text-2xl font-bold text-white hover:underline break-all block mb-5">
+                                info@mineducation.com
+                            </a>
+                            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                                <a href="mailto:info@mineducation.com" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white text-indigo-700 text-sm font-bold hover:bg-indigo-50 transition-colors shadow-sm">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    </svg>
+                                    <span>Send Email</span>
+                                </a>
+                                <button id="copy-email-btn" onclick="copyEmail()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-500/40 border border-white/30 text-white text-sm font-bold hover:bg-indigo-500/60 transition-colors shadow-sm">
+                                    <svg id="copy-icon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                                    </svg>
+                                    <span id="copy-text">Copy Email Address</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 text-sm text-indigo-100">
+                            <div class="flex items-center gap-2">
+                                <svg class="w-5 h-5 text-purple-200 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                <span>20 years of trusted experience.</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-5 h-5 text-purple-200 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span>Personalized class placement.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white font-bold text-sm">
+                        M
+                    </div>
+                    <span class="font-bold text-white tracking-tight">Min Education</span>
+                </div>
+                <p class="text-sm text-slate-400 text-center">
+                    © <span id="year"></span> Min Education. Celebrating 20 years of excellence in learning.
+                </p>
+                <a href="mailto:contact@mineducation.com" class="text-sm font-medium text-indigo-400 hover:text-indigo-300 transition-colors">
+                    contact@mineducation.com
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Application Script -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        /**
+         * Switch cleanly between Home and Contact views
+         */
+        function switchView(view) {
+            const homeView = document.getElementById('view-home');
+            const contactView = document.getElementById('view-contact');
+            const navHome = document.getElementById('nav-home');
+            const navContact = document.getElementById('nav-contact');
+
+            if (view === 'contact') {
+                homeView.classList.add('hidden');
+                homeView.classList.remove('block');
+                contactView.classList.remove('hidden');
+                contactView.classList.add('block');
+
+                navContact.className = 'px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200 bg-indigo-50 text-indigo-700';
+                navHome.className = 'px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200 text-slate-600 hover:text-indigo-700 hover:bg-slate-50';
+            } else {
+                contactView.classList.add('hidden');
+                contactView.classList.remove('block');
+                homeView.classList.remove('hidden');
+                homeView.classList.add('block');
+
+                navHome.className = 'px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200 bg-indigo-50 text-indigo-700';
+                navContact.className = 'px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-200 text-slate-600 hover:text-indigo-700 hover:bg-slate-50';
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        /**
+         * Navigate to Contact view with a specific class pre-selected
+         */
+        function openContactWithSubject(subject) {
+            const select = document.getElementById('subject');
+            if (select) {
+                select.value = subject;
+            }
+            switchView('contact');
+        }
+
+        /**
+         * Copy email address to clipboard (iFrame safe using execCommand)
+         */
+        function copyEmail() {
+            const emailText = 'contact@mineducation.com';
+            const tempInput = document.createElement('input');
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const copyText = document.getElementById('copy-text');
+            const copyBtn = document.getElementById('copy-email-btn');
+            
+            copyText.textContent = 'Copied!';
+            copyBtn.classList.add('bg-emerald-50', 'text-emerald-700');
+            copyBtn.classList.remove('bg-white', 'text-indigo-700');
+
+            setTimeout(() => {
+                copyText.textContent = 'Copy Email Address';
+                copyBtn.classList.remove('bg-emerald-50', 'text-emerald-700');
+                copyBtn.classList.add('bg-white', 'text-indigo-700');
+            }, 2200);
+        }
+
+        /**
+         * Handle contact form submission with confirmation state
+         */
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = document.getElementById('contact-form');
+            const successBox = document.getElementById('form-success');
+
+            form.classList.add('hidden');
+            successBox.classList.remove('hidden');
+        }
+
+        /**
+         * Navigate to Contact view
+         */
+        function openContactWithSubject() {
+            switchView('contact');
+        }
+
+        /**
+         * Copy email address to clipboard (iFrame safe using execCommand)
+         */
+        function copyEmail() {
+            const emailText = 'info@mineducation.com';
+            const tempInput = document.createElement('input');
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const copyText = document.getElementById('copy-text');
+            const copyBtn = document.getElementById('copy-email-btn');
+            
+            copyText.textContent = 'Copied!';
+            copyBtn.classList.add('bg-emerald-500/80', 'border-emerald-300');
+            copyBtn.classList.remove('bg-indigo-500/40', 'border-white/30');
+
+            setTimeout(() => {
+                copyText.textContent = 'Copy Email Address';
+                copyBtn.classList.remove('bg-emerald-500/80', 'border-emerald-300');
+                copyBtn.classList.add('bg-indigo-500/40', 'border-white/30');
+            }, 2200);
+        }
+    </script>
+</body>
+</html>
